@@ -136,6 +136,19 @@ user journey work.
 - [CodeSoul on Hugging Face](https://huggingface.co/CodeSoulco)
 - [CodeSoul on GitHub](https://github.com/CodeSoul-co)
 
+## Feedback, contact, and contributions
+
+Found an unclear instruction, an installation issue, a useful real-world scenario, or an idea that
+would make either Skill more helpful? We would like to hear it.
+
+- Email CodeSoul at [openex@code-soul.com](mailto:openex@code-soul.com).
+- Use this public repository's Issues for public documentation feedback and reproducible usage
+  reports.
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing a documentation change.
+
+Please never include passwords, API keys, private project data, customer information, or private
+Skill package contents in an issue, pull request, or email.
+
 ## Development team and license
 
 Developed and maintained by **[CodeSoul](https://github.com/CodeSoul-co)**.
@@ -145,4 +158,3 @@ source-available software distributed under the PolyForm Strict License 1.0.0 an
 permitted noncommercial use. The license included in each downloaded package is authoritative.
 Public visibility of this guide does not grant permission to copy, redistribute, modify, or
 commercially use the private Skill packages.
-

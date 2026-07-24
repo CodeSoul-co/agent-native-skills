@@ -126,6 +126,18 @@ Mock 可以用于单元测试，但不能用来证明真实集成或完整用户
 - [CodeSoul Hugging Face](https://huggingface.co/CodeSoulco)
 - [CodeSoul GitHub](https://github.com/CodeSoul-co)
 
+## 反馈、联系与参与贡献
+
+如果你发现说明不够清楚、安装遇到问题、拥有值得支持的真实场景，或有能让两个 Skill
+更好用的建议，欢迎告诉我们。
+
+- 发送邮件至 [openex@code-soul.com](mailto:openex@code-soul.com) 联系 CodeSoul。
+- 可以使用本公开仓库的 Issues 提交公开的文档反馈和可复现的使用问题。
+- 提交文档修改前，请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+请勿在 Issue、Pull Request 或邮件中提供密码、API Key、私有项目数据、客户信息或私有 Skill
+包的内容。
+
 ## 开发团队与许可
 
 由 **[CodeSoul](https://github.com/CodeSoul-co)** 开发与维护。
