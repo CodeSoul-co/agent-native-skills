@@ -3,7 +3,7 @@
 [简体中文](README_zh.md)
 
 Two production-oriented Agent Skills for taking a real product from an incomplete idea to a
-verified Hypha-based Agent product.
+verified Agent product with an explicit, module-by-module implementation strategy.
 
 > **Official access:** sign in, verify eligibility, and download the current packages from
 > [CodeSoul Skill Garden](https://skills.code-soul.com).
@@ -16,11 +16,12 @@ contain the private Skill packages, mirror their source, or provide a direct-dow
 | Phase | Skill | Input | Verified output |
 | --- | --- | --- | --- |
 | 1. Define | `agent-native-requirements` | An idea, PRD, existing system, or project context | A decision-complete engineering handoff that a development Agent can implement without returning to the user |
-| 2. Build | `hypha-domain-builder` | The approved handoff, or equivalent complete contracts | A complete Agent product developed on the latest official Hypha source, with real tests, repair evidence, environment setup, and startup/operations documentation |
+| 2. Build | `hypha-domain-builder` | The approved handoff, or equivalent complete contracts | A complete Agent product using the approved module routes, with real tests, repair evidence, environment setup, and startup/operations documentation |
 
 The boundary is deliberate. The requirements Skill prepares documents only; the builder consumes
 approved documents and implements the product. Use phase 1 alone when you only need a specification,
-or both phases when the target product will run on Hypha.
+or both phases whenever you want the complete product implemented. Hypha is the recommended base,
+not a requirement.
 
 ## Start here
 
@@ -47,12 +48,14 @@ the requirements are complete enough for an engineering agent to build without c
 Use this when the idea, PRD, workflow, data contract, risk, quality target, or delivery boundary is
 not yet fully specified.
 
-### 2. Build a project on Hypha
+### 2. Build the Agent product
 
 ```text
 Help me install the hypha-domain-builder Skill from the ZIP I downloaded. Read the approved
-requirements for "[project name]", then build, test, fix, and document the complete Agent product
-strictly on the latest Hypha source.
+requirements and module adoption plan for "[project name]", then build, test, fix, and document
+the complete Agent product. Use pinned Hypha packages, source, or a hybrid only where the plan
+selects them and availability is verified; otherwise follow the approved other-framework or
+project-owned route.
 ```
 
 Use this only when the engineering handoff is ready, or when you already have an equivalent,
@@ -76,7 +79,7 @@ To keep the Skill inside one project:
 Restart the Agent or begin a new session after installation so it reloads the Skill inventory. The
 package README also documents native targets and platform-specific locations for Codex, Claude
 Code, Kimi Code, OpenCode, Reasonix, OpenClaw, Hermes, Grok Build, Gemini CLI, GitHub Copilot CLI,
-and other compatible Agents.
+Trae, WorkBuddy, Qoder, Cursor, Devin, and other compatible Agents.
 
 If your Agent does not support a native Skill directory, ask it to read the extracted `SKILL.md`
 and its referenced files before working. Keep the complete package together; copying only
@@ -94,24 +97,33 @@ teams commonly have to rediscover:
 - target delivery grade and promotion path: prototype, controlled pilot, production, or commercial;
 - concurrency, latency, availability, capacity, cost, and stability targets;
 - Agent behavior, tools, memory, context, execution, prompt, cache, human approval, and evaluation;
+- a module adoption plan covering verified official packages, pinned source, another framework,
+  or intentional project-owned implementation, including upgrade and fallback ownership;
 - security, privacy, compliance, observability, operations, migration, rollback, and acceptance;
 - unknowns and assumptions that must be closed before implementation.
 
 Choosing a lower grade changes the target rigor, but it does not allow development-critical
 questions to be skipped.
 
-## What the Hypha builder delivers
+## What the Agent system builder delivers
 
-`hypha-domain-builder` is not a framework generator or test scaffold. It requires the coding Agent
-to clone or update the official [Hypha](https://github.com/CodeSoul-co/Hypha) repository first and
-perform deep secondary development through Hypha's real extension contracts.
+`hypha-domain-builder` is an Agent system builder, not a framework generator or test scaffold.
+[Hypha](https://github.com/CodeSoul-co/Hypha) is the recommended base, but the approved handoff may
+select exact official Hypha packages, pinned Hypha source, a controlled hybrid, another framework,
+or a frameworkless project-owned implementation for the product and for individual modules.
+
+Official package availability is verified at implementation time; a planned package name is not
+treated as a published release. The coding Agent clones or updates Hypha only when a source route
+is selected or a package release must be audited against its source. Every selected route records
+its version or commit, ownership boundary, tests, upgrade path, fallback, and rollback.
 
 Depending on the approved requirements, it implements and verifies:
 
-- DomainPack and business workflows;
-- governed tools, MCP integrations, execution, memory/context, prompts/reasoning, caches, and policy;
+- business workflows, runtime/state, events, replay, and recovery;
+- governed tools, MCP integrations, execution, memory/context, prompts/models, caches, and policy;
 - product-specific API, CLI, web, app, chatbot, or execution surfaces;
 - data and asset adapters, environment contracts, secrets handling, and migrations;
+- module ownership, dependency provenance, compatibility, upgrade, fallback, and rollback evidence;
 - real provider/integration/end-to-end tests, repair and regression loops;
 - clean-start verification, release evidence, startup guide, user guide, operations guide, and
   troubleshooting instructions.
@@ -122,11 +134,12 @@ user journey work.
 ## Picking the right path
 
 - **Only documentation is needed:** use `agent-native-requirements`.
-- **A complete Hypha product is needed:** use both Skills in order.
+- **A complete Agent product is needed:** use both Skills in order; the approved module plan decides
+  whether it uses Hypha packages, Hypha source, a hybrid, another framework, or no framework.
 - **Approved equivalent documents already exist:** start with `hypha-domain-builder`; it will block
   rather than invent a material missing contract.
-- **The product will not use Hypha:** use the requirements Skill, then hand its framework-neutral
-  documents to another implementation workflow.
+- **The product will not use Hypha:** the same builder remains applicable and must follow the
+  approved other-framework or project-owned routes.
 
 ## Official links
 
